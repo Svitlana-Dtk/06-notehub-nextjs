@@ -8,8 +8,8 @@ import {
   useQueryClient,
 } from '@tanstack/react-query';
 
-import { createNote } from '../../src/lib/api';
-import type { CreateNoteData } from '../../src/lib/api';
+import { createNote } from '@/lib/api';
+import type { CreateNoteData } from '@/lib/api';
 
 import css from './NoteForm.module.css';
 

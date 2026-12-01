@@ -1,4 +1,4 @@
-// src/lib/api.ts
+//lib/api.ts
 
 import axios, { type AxiosResponse } from 'axios';
 import type { Note, NoteTag } from '@/types/note';
